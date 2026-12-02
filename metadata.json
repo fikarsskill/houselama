@@ -1,0 +1,6 @@
+{
+  "name": "Chubby House Maker — Studio Topologi 3D",
+  "description": "Pembuat rumah 3D prosedural bergaya stylized dengan automasi topologi: vertex welding, konversi tri-to-quad, planar dissolve, culling face tersembunyi, dan export GLB/OBJ bersih untuk Blender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

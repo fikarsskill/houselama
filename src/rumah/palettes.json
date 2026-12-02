@@ -1,0 +1,62 @@
+{
+  "tavern": {
+    "name": "Tavern Hangat",
+    "colorWall": "#eadcc9",
+    "colorRoof": "#a34636",
+    "colorTimber": "#5e3b26",
+    "colorStone": "#8b857d",
+    "colorAccent": "#c9883b",
+    "colorWindow": "#ffbe5c",
+    "colorFoliage": "#688c4b"
+  },
+  "witch": {
+    "name": "Pondok Penyihir",
+    "colorWall": "#82778c",
+    "colorRoof": "#383d5e",
+    "colorTimber": "#3c2e2d",
+    "colorStone": "#626470",
+    "colorAccent": "#7c5394",
+    "colorWindow": "#7cf5b6",
+    "colorFoliage": "#4f7a5a"
+  },
+  "cottage": {
+    "name": "Desa Cerah",
+    "colorWall": "#f2e8d5",
+    "colorRoof": "#4d7a5b",
+    "colorTimber": "#7a5235",
+    "colorStone": "#999288",
+    "colorAccent": "#d99b43",
+    "colorWindow": "#ffd478",
+    "colorFoliage": "#6fa34b"
+  },
+  "nordic": {
+    "name": "Kayu Nordik",
+    "colorWall": "#c8b8a4",
+    "colorRoof": "#495a69",
+    "colorTimber": "#473327",
+    "colorStone": "#737980",
+    "colorAccent": "#b0533c",
+    "colorWindow": "#ffa94d",
+    "colorFoliage": "#537352"
+  },
+  "medit": {
+    "name": "Mediterania",
+    "colorWall": "#f5eadc",
+    "colorRoof": "#c96838",
+    "colorTimber": "#875c3e",
+    "colorStone": "#b5a898",
+    "colorAccent": "#3c7a99",
+    "colorWindow": "#ffe18c",
+    "colorFoliage": "#769948"
+  },
+  "clay_pastoral": {
+    "name": "Pastoral Clay",
+    "colorWall": "#e5b25b",
+    "colorRoof": "#b9563d",
+    "colorTimber": "#7b5336",
+    "colorStone": "#c99f6d",
+    "colorAccent": "#d97a48",
+    "colorWindow": "#fff0bd",
+    "colorFoliage": "#789845"
+  }
+}

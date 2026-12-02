@@ -1,0 +1,76 @@
+{
+  "sections": [
+    {
+      "id": "shape",
+      "title": "Bentuk & Anti-Kaku",
+      "toggles": [
+        { "prop": "gable1", "label": "Gabel Lt.1" },
+        { "prop": "gable2", "label": "Gabel Lt.2", "condition": "floors2" },
+        { "prop": "terraceEnabled", "label": "Atap Datar Balkoni", "condition": "floors2" },
+        { "prop": "balconyDoorEnabled", "label": "Pintu Balkoni Lt.2", "condition": "floors2" },
+        { "prop": "floorTrim", "label": "Sabuk Balok" },
+        { "prop": "wingEnabled", "label": "Sayap Samping" },
+        { "prop": "porchEnabled", "label": "Serambi Pintu" },
+        { "prop": "feedTroughEnabled", "label": "Palung Pakan Jerami", "condition": "openWall" }
+      ],
+      "sliders": [
+        { "prop": "width", "label": "Lebar Dasar", "min": 1.2, "max": 3.8, "step": 0.05 },
+        { "prop": "depth", "label": "Panjang / Kedalaman", "min": 1.2, "max": 3.8, "step": 0.05 },
+        { "prop": "height1", "label": "Tinggi Lt.1", "min": 1.2, "max": 2.8, "step": 0.05 },
+        { "prop": "openWallKneeHeight", "label": "Tinggi Tembok Bawah", "min": 0.2, "max": 0.62, "step": 0.02, "condition": "openKneeWall" },
+        { "prop": "openWallRails", "label": "Jumlah Palang Kayu", "min": 0, "max": 3, "step": 1, "isInt": true, "condition": "openWall" },
+        { "prop": "cornerRoundness", "label": "Kebulatan Sudut (Clay)", "min": 0, "max": 1, "step": 0.05 },
+        { "prop": "upperWidthScale", "label": "Lebar Lt.2 (Skala)", "min": 0.45, "max": 1.85, "step": 0.02, "condition": "floors2" },
+        { "prop": "upperScale", "label": "Panjang Lt.2 (Skala)", "min": 0.45, "max": 1.85, "step": 0.02, "condition": "floors2" },
+        { "prop": "upperHeight", "label": "Tinggi Lt.2", "min": 1.1, "max": 2.6, "step": 0.05, "condition": "floors2" },
+        { "prop": "upperOffsetX", "label": "Geser Lt.2 (X)", "min": -1.2, "max": 1.2, "step": 0.05, "condition": "floors2" },
+        { "prop": "upperOffsetZ", "label": "Geser Lt.2 (Z)", "min": -1.2, "max": 1.2, "step": 0.05, "condition": "floors2" },
+        { "prop": "wingWidth", "label": "Lebar Sayap", "min": 0.75, "max": 2.2, "step": 0.05, "condition": "wing" },
+        { "prop": "wingHeight", "label": "Tinggi Sayap", "min": 0.9, "max": 2.2, "step": 0.05, "condition": "wing" },
+        { "prop": "porchWidth", "label": "Lebar Serambi", "min": 0.8, "max": 1.8, "step": 0.05, "condition": "porch" },
+        { "prop": "porchDepth", "label": "Dalam Serambi", "min": 0.65, "max": 1.5, "step": 0.05, "condition": "porch" },
+        { "prop": "flare", "label": "Flare Dinding (Taper)", "min": -0.12, "max": 0.28, "step": 0.01 },
+        { "prop": "bulge", "label": "Chubby Bulge", "min": 0, "max": 0.18, "step": 0.005 },
+        { "prop": "leanX", "label": "Kemiringan X", "min": -0.25, "max": 0.25, "step": 0.01 },
+        { "prop": "leanZ", "label": "Kemiringan Z", "min": -0.2, "max": 0.2, "step": 0.01 },
+        { "prop": "wobble", "label": "Wobble Organik", "min": 0, "max": 0.12, "step": 0.005 }
+      ]
+    },
+    {
+      "id": "roof",
+      "title": "Atap & Genteng 3D",
+      "toggles": [
+        { "prop": "dormerEnabled", "label": "Jendela Loteng (Dormer)" }
+      ],
+      "sliders": [
+        { "prop": "roofPitch", "label": "Tinggi Atap", "min": 0.65, "max": 2.1, "step": 0.05 },
+        { "prop": "roofOverhang", "label": "Overhang Atap", "min": 0.1, "max": 0.55, "step": 0.02 },
+        { "prop": "roofSag", "label": "Kelengkungan Atap (Sag)", "min": 0, "max": 0.28, "step": 0.01 },
+        { "prop": "roofTrimThick", "label": "Lis Tebal Atap", "min": 0, "max": 1, "step": 0.05 },
+        { "prop": "shingleRows", "label": "Baris Genteng 3D", "min": 1, "max": 7, "step": 1, "isInt": true },
+        { "prop": "shingleChaos", "label": "Ketidakaturan Genteng", "min": 0, "max": 1, "step": 0.02 },
+        { "prop": "ridgeProtrude", "label": "Tonjolan Nok Atap", "min": 0.05, "max": 0.45, "step": 0.02 }
+      ]
+    },
+    {
+      "id": "detail",
+      "title": "Detail Arsitektur",
+      "toggles": [
+        { "prop": "chimneyEnabled", "label": "Cerobong Asap" },
+        { "prop": "balconyEnabled", "label": "Balkon Kayu" },
+        { "prop": "signEnabled", "label": "Papan Nama" },
+        { "prop": "lanternEnabled", "label": "Lentera Gantung" },
+        { "prop": "plinthEnabled", "label": "Fondasi Batu" },
+        { "prop": "baseSlabEnabled", "label": "Alas Tanah" }
+      ],
+      "sliders": [
+        { "prop": "chimneyBend", "label": "Lekuk Cerobong", "min": 0, "max": 0.8, "step": 0.02, "condition": "chimney" },
+        { "prop": "windowCount", "label": "Jumlah Jendela", "min": 0, "max": 6, "step": 1, "isInt": true },
+        { "prop": "windowSkew", "label": "Kemiringan Jendela", "min": 0, "max": 0.12, "step": 0.005 },
+        { "prop": "doorSteps", "label": "Anak Tangga Pintu", "min": 0, "max": 4, "step": 1, "isInt": true },
+        { "prop": "quoinsCount", "label": "Batu Sudut (Quoins)", "min": 0, "max": 16, "step": 1, "isInt": true },
+        { "prop": "foliageDensity", "label": "Kepadatan Tanaman", "min": 0, "max": 1, "step": 0.05 }
+      ]
+    }
+  ]
+}

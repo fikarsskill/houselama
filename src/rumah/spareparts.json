@@ -1,0 +1,134 @@
+{
+  "window": [
+    {
+      "id": "classic",
+      "name": "Klasik 2-Daun",
+      "description": "Bingkai kayu chubby dengan palang tengah standar."
+    },
+    {
+      "id": "arched",
+      "name": "Lengkung Arch",
+      "description": "Jendela bermahkota lengkung gotik dengan kisi silang."
+    },
+    {
+      "id": "round",
+      "name": "Bundar (Porthole)",
+      "description": "Bingkai oktagonal membulat dengan palang plus."
+    },
+    {
+      "id": "shutter",
+      "name": "Daun Kayu (Shutter)",
+      "description": "Dilengkapi sepasang daun penutup kayu di kiri & kanan."
+    },
+    {
+      "id": "bay",
+      "name": "Bay Window (Menjorok)",
+      "description": "Jendela 3-sisi menjorok keluar dengan atap mini kayu."
+    },
+    {
+      "id": "clay_arch",
+      "name": "Jendela Lengkung Clay",
+      "description": "Bingkai lengkung lembut dengan ambang clay tebal & kisi silang."
+    }
+  ],
+  "door": [
+    {
+      "id": "plank_classic",
+      "name": "Pintu Papan Klasik",
+      "description": "Pintu papan vertikal dengan kusen kayu & tangga batu."
+    },
+    {
+      "id": "arched_tavern",
+      "name": "Pintu Lengkung Tavern",
+      "description": "Kusen lengkung batu/kayu dengan palang engsel besi."
+    },
+    {
+      "id": "double_grand",
+      "name": "Pintu Ganda Lebar",
+      "description": "Dua daun pintu dengan palang tengah & ambang kokoh."
+    },
+    {
+      "id": "hobbit_round",
+      "name": "Pintu Bulat Organik",
+      "description": "Daun pintu bundar dengan bingkai kayu melengkung."
+    },
+    {
+      "id": "clay_arched_porch",
+      "name": "Pintu Lengkung Tebal Clay",
+      "description": "Pintu papan lengkung dengan kusen clay tebal & undakan bundar."
+    }
+  ],
+  "chimney": [
+    {
+      "id": "bent_stone",
+      "name": "Cerobong Lekuk Batu",
+      "description": "Cerobong batu organik melengkung klasik."
+    },
+    {
+      "id": "tall_brick",
+      "name": "Cerobong Bertingkat",
+      "description": "Leher bertingkat dengan mahkota batu lebar bertopi."
+    },
+    {
+      "id": "pipe_forge",
+      "name": "Pipa Tungku Besi",
+      "description": "Pipa silinder gelap dengan tudung kerucut anti-hujan."
+    },
+    {
+      "id": "clay_hearth",
+      "name": "Cerobong Clay Menyatu",
+      "description": "Cerobong gendut lurus dari dasar dinding dengan bibir cincin atas."
+    }
+  ],
+  "balcony": [
+    {
+      "id": "timber_rail",
+      "name": "Balkon Pagar Kayu",
+      "description": "Dek kayu chubby dengan tiang & palang atas klasik."
+    },
+    {
+      "id": "stone_parapet",
+      "name": "Balkon Parapet Batu",
+      "description": "Dinding pagar batu rendah dengan pilar sudut kokoh."
+    },
+    {
+      "id": "flower_box",
+      "name": "Balkon Kotak Bunga",
+      "description": "Balkon kayu lengkap dengan bak tanaman di depan pagar."
+    }
+  ],
+  "sign": [
+    {
+      "id": "hanging_board",
+      "name": "Papan Gantung Persegi",
+      "description": "Lengan kayu panjang dengan papan persegi panjang."
+    },
+    {
+      "id": "shield_crest",
+      "name": "Perisai Tavern",
+      "description": "Papan gantung berbentuk perisai runcing bawah."
+    },
+    {
+      "id": "round_emblem",
+      "name": "Plakat Bundar",
+      "description": "Papan bundar menggantung dengan dua pengait."
+    }
+  ],
+  "lantern": [
+    {
+      "id": "classic_cage",
+      "name": "Lentera Gantung Klasik",
+      "description": "Lentera prisma 5-sisi menggantung di lengan kayu."
+    },
+    {
+      "id": "wall_sconce",
+      "name": "Obor Sconce Dinding",
+      "description": "Dudukan dinding miring dengan nyala lampu ke atas."
+    },
+    {
+      "id": "bell_hood",
+      "name": "Lentera Tudung Lonceng",
+      "description": "Tudung kerucut lebar dengan bohlam kaca hangat."
+    }
+  ]
+}

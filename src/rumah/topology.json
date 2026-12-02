@@ -1,0 +1,83 @@
+{
+  "original": {
+    "label": "Asli (Non-Indexed)",
+    "description": "Geometri mentah tanpa welding/quad (sama seperti housemaker v1.0).",
+    "config": {
+      "enabled": false,
+      "preset": "original",
+      "weldVertices": false,
+      "quadify": false,
+      "planarSimplify": false,
+      "collapseEnabled": false,
+      "cullHiddenFaces": false,
+      "cullGroundFaces": false,
+      "mergeByMaterial": false
+    }
+  },
+  "clean_quad": {
+    "label": "Otomatis Bersih (Quad)",
+    "description": "Weld vertex, hapus face tersembunyi, planar dissolve, dan konversi Tri → Quad.",
+    "config": {
+      "enabled": true,
+      "preset": "clean_quad",
+      "weldVertices": true,
+      "weldThreshold": 0.0008,
+      "quadify": true,
+      "quadMaxAngle": 22,
+      "planarSimplify": true,
+      "planarAngle": 3.5,
+      "planarTol": 0.0012,
+      "collapseEnabled": false,
+      "collapseRatio": 0.85,
+      "cullHiddenFaces": true,
+      "cullGroundFaces": true,
+      "creaseAngle": 42,
+      "preserveColors": true,
+      "mergeByMaterial": false
+    }
+  },
+  "game_lowpoly": {
+    "label": "Game-Ready Low-Poly",
+    "description": "Reduksi agresif (Planar + QEM Collapse), gabung per material, quad dominan.",
+    "config": {
+      "enabled": true,
+      "preset": "game_lowpoly",
+      "weldVertices": true,
+      "weldThreshold": 0.0012,
+      "quadify": true,
+      "quadMaxAngle": 26,
+      "planarSimplify": true,
+      "planarAngle": 8.5,
+      "planarTol": 0.0035,
+      "collapseEnabled": true,
+      "collapseRatio": 0.65,
+      "cullHiddenFaces": true,
+      "cullGroundFaces": true,
+      "creaseAngle": 46,
+      "preserveColors": true,
+      "mergeByMaterial": true
+    }
+  },
+  "precision_cad": {
+    "label": "Presisi Ketat (Blender)",
+    "description": "Weld ketat tanpa merubah kurva organik + quadifikasi rapi untuk edit di Blender.",
+    "config": {
+      "enabled": true,
+      "preset": "precision_cad",
+      "weldVertices": true,
+      "weldThreshold": 0.0004,
+      "quadify": true,
+      "quadMaxAngle": 14,
+      "planarSimplify": true,
+      "planarAngle": 1.5,
+      "planarTol": 0.0003,
+      "collapseEnabled": false,
+      "collapseRatio": 1.0,
+      "cullHiddenFaces": true,
+      "cullGroundFaces": false,
+      "creaseAngle": 35,
+      "preserveColors": true,
+      "mergeByMaterial": false
+    }
+  }
+}
